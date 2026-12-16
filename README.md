@@ -35,6 +35,17 @@
 
 ---
 
+## English Overview
+
+**DiTing AI Bilibili video-to-notes template** — an open-source GitHub Actions starter + public course-notes library. Fork this repo, add your own `DITING_API_KEY` as an Actions secret, then submit a Bilibili video or multi-part collection URL via a GitHub Issue. Actions calls the DiTing AI API and commits a timestamped Markdown note (transcript, polished transcript, outline, Q&A pairs) into `📚_知识库分类/`.
+
+- **Inputs**: Bilibili video links / BV IDs / b23.tv short links / multi-part collections, Douyin & Xiaohongshu share links, local audio/video files.
+- **Free tier**: 30 minutes per month; videos under 5 minutes do not consume quota.
+- **Full web workflow** (collection knowledge extraction: module → knowledge points → episode index, self-tests, three-sentence notes, flashcards): [diting.cc](https://diting.cc/?from=github&c=20261216-github-notes)
+- **Official site**: [https://diting.cc](https://diting.cc/?from=github&c=20261216-github-notes)
+
+---
+
 ## 五步上手
 
 > 前置：一个 GitHub 账号 + 一个谛听AI 的 API Key。
@@ -139,7 +150,7 @@ CATEGORY=02_🤖AI前沿与高薪技术
 
 - 分类数：**2**
 - 笔记总数：**138**
-- 最后更新：**2026-12-16 10:54**
+- 最后更新：**2026-12-16 11:16**
 
 ---
 
@@ -412,5 +423,5 @@ python scripts/transcribe_worker.py
 </p>
 
 <p align="center">
-  <sub>本 README 由 <code>scripts/build_seo_readme.py</code> 自动生成 | 最后更新: 2026-12-16 10:54</sub>
+  <sub>本 README 由 <code>scripts/build_seo_readme.py</code> 自动生成 | 最后更新: 2026-12-16 11:16</sub>
 </p>
