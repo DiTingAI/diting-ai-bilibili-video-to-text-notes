@@ -51,6 +51,14 @@ README_HEADER = """# 谛听AI 开源网课笔记库：B站视频 / 多P合集自
 
 > 需要「合集知识提取（模块 → 知识点 → 单集索引）、自测、我的三句话、闪卡复习」等完整能力，请直接使用官网：[diting.cc](https://diting.cc/?from=github&c=20261216-github-notes)（微信扫码即可登录）。
 
+## 30 秒看懂这个仓库
+
+| 适合谁 | 30 秒能得到什么 | 不适合谁 |
+| :--- | :--- | :--- |
+| 想批量试「B站多P合集转文字」、又不想装环境的人 | Fork 本仓库 + 填自己的 `DITING_API_KEY` → Issue 丢链接 → Actions 自动生成带时间戳 Markdown 笔记 | 需要合集知识提取 / 自测 / 我的三句话 / 闪卡复习：请直接去 [diting.cc](https://diting.cc/?from=github&c=20261216-github-notes) 网页端 |
+| 想用 GitHub Actions 自动沉淀网课笔记的人 | 逐字稿、AI 精校版、智能大纲、QA 问答对，点击时间戳可回到原视频对应秒数 | 不想 Fork / 不想配置 API Key：直接用官网网页版 |
+| 想看「谛听AI API + GitHub Actions」最小示例的开发者 | 一套可复用的自动化模板，可改造成自己的课程合集笔记库 | 付费课程、充电专属、会员专享等非公开内容不在处理范围 |
+
 ---
 
 ## English Overview
